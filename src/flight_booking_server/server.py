@@ -5,9 +5,9 @@ import json
 from mcp.server import MCPServer
 from mcp.server.mcpserver.exceptions import ToolError
 
-from . import database
-from .data import AIRPORTS, FLIGHTS
-from .models import Booking, Flight
+from flight_booking_server import database
+from flight_booking_server.data import AIRPORTS, FLIGHTS
+from flight_booking_server.models import Booking, Flight
 
 mcp = MCPServer("Flight Booking Server")
 
