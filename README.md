@@ -27,7 +27,7 @@ An educational **Model Context Protocol (MCP)** project using the official Pytho
 ## Setup
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/joisyousef/Learn-MCP.git
 cd flight-booking-mcp
 uv sync --all-groups
 ```
